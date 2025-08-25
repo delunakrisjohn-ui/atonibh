@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Mobile-friendly -->
+  <title>Ato Ni Boarding House - Contact</title>
+  <style>
+    /* Reset & Base */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: linear-gradient(to right, #1ea5ed, rgb(12, 170, 198), #5a97e8b4);
+      background-attachment: fixed;
+      color: black;
+      line-height: 1.6;
+    }
+
+    /* Navbar */
+    nav {
+      background: rgba(100,100,100,0.7);
+      padding: 15px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(5px);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    /* Burger button */
+    .menu-btn {
+      font-size: 30px;
+      cursor: pointer;
+      color: white;
+      display: none; /* hidden on desktop */
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      transition: left 0.3s ease;
+    }
+    .nav-links li {
+      margin: 8px 12px;
+      position: relative;
+    }
+    .nav-links li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1rem;
+      padding: 5px 0;
+      position: relative;
+      transition: color 0.3s ease;
+    }
+    .nav-links li a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 0%;
+      height: 2px;
+      background: cyan;
+      transition: width 0.3s ease;
+    }
+    .nav-links li a:hover::after {
+      width: 100%;
+    }
+    .nav-links li a:hover {
+      color: cyan;
+    }
+    .nav-links li input[type="date"] {
+      padding: 5px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 0.9rem;
+    }
+
+    /* Header */
+    h1, h2 {
+      text-align: center;
+      margin: 20px 0 10px;
+      color: black;
+    }
+    h1 {
+      font-size: 2.2rem;
+    }
+    h2 {
+      font-size: 1.5rem;
+      color: rgb(4, 25, 48);
+    }
+
+    /* Container */
+    .container {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    /* Contact Card */
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+    }
+    .card h3 {
+      margin-bottom: 15px;
+      color: teal;
+      font-size: 1.3rem;
+    }
+    .card p {
+      margin-bottom: 10px;
+      font-size: 1.1rem;
+    }
+    .card a {
+      color: #1ea5ed;
+      font-weight: bold;
+      text-decoration: none;
+    }
+    .card a:hover {
+      color: teal;
+      text-decoration: underline;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(0,0,0,0.8);
+      color: white;
+      margin-top: 40px;
+    }
+
+    /* Responsive Tweaks */
+    @media (max-width: 768px) {
+      .menu-btn {
+        display: block; /* show burger */
+      }
+
+      .nav-links {
+        position: absolute;
+        top: 60px;
+        left: -100%;
+        flex-direction: column;
+        background: rgba(100,100,100,0.95);
+        width: 100%;
+        padding: 20px;
+      }
+
+      .nav-links.active {
+        left: 0;
+      }
+
+      .nav-links li {
+        margin: 12px 0;
+        width: 100%;
+        text-align: center;
+      }
+
+      h1 {
+        font-size: 2rem;
+      }
+      h2 {
+        font-size: 1.3rem;
+      }
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 1.7rem;
+      }
+      h2 {
+        font-size: 1.1rem;
+      }
+      .card {
+        padding: 18px;
+      }
+      .card p {
+        font-size: 1rem;
+      }
+      .nav-links li input[type="date"] {
+        width: 100%;
+        max-width: 200px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="logo" style="color:white; font-weight:bold;">Ato Ni</div>
+    <span class="menu-btn">&#9776;</span>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="members.html">Borders</a></li>
+      <li><a href="index2.html">About Us</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><input type="date"></li>
+    </ul>
+  </nav>
+
+  <!-- Header -->
+  <h1>Ato Ni Boarding House</h1>
+  <h2>📞 Get in Touch With Us</h2>
+
+  <!-- Contact Info -->
+  <div class="container">
+    <div class="card">
+      <h3>📱 Phone</h3>
+      <p><strong>Contact:</strong> 09380355713</p>
+    </div>
+
+    <div class="card">
+      <h3>🌍 Social Media</h3>
+      <p>Visit us on: <a href="https://www.facebook.com/majean.ato" target="_blank">Facebook</a></p>
+    </div>
+
+    <div class="card">
+      <h3>📍 Location</h3>
+      <p>Purok 6, Ampayun, Butuan City, Philippines</p>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Ato Ni Boarding House | All Rights Reserved</p>
+  </footer>
+
+  <!-- JS for toggle -->
+  <script>
+    const menuBtn = document.querySelector(".menu-btn");
+    const navLinks = document.querySelector(".nav-links");
+
+    menuBtn.addEventListener("click", () => {
+      navLinks.classList.toggle("active");
+    });
+  </script>
+
+</body>
+</html>
